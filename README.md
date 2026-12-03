@@ -33,3 +33,5 @@ npx serve .
 1. Sube este repositorio a GitHub, GitLab o Bitbucket.
 2. Importa el proyecto en [Vercel](https://vercel.com/).
 3. Mantén el **Framework Preset** en `Other` (sin comando de build ni directorio de salida adicional) y haz clic en **Deploy**.
+
+PRUEBA
