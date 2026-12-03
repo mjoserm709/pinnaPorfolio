@@ -1,0 +1,1190 @@
+﻿<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virginia Jose Ramirez Martinez | Licenciatura en Marketing & Estrategia</title>
+  <meta name="description" content="Portafolio profesional de Virginia Jose Ramirez Martinez, Licenciada en Marketing & Estrategia. Especialista en marketing digital, análisis de campañas, branding y contenido audiovisual." />
+  <meta name="keywords" content="Virginia Jose Ramirez Martinez, Marketing, Estrategia, Marketing Digital, Branding, Portafolio" />
+  <meta name="author" content="Virginia Jose Ramirez Martinez" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#03524E" />
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Portafolio — Virginia Jose Ramirez Martinez" />
+  <meta property="og:title" content="Virginia Jose Ramirez Martinez | Marketing & Estrategia" />
+  <meta property="og:description" content="Conoce mis proyectos de marketing digital, estrategia de marca, análisis de campañas y contenido audiovisual." />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Virginia Jose Ramirez Martinez | Marketing & Estrategia" />
+  <meta name="twitter:description" content="Conoce mis proyectos de marketing digital, estrategia de marca, análisis de campañas y contenido audiovisual." />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2303524E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%231BB39C'%3EVJ%3C/text%3E%3C/svg%3E" />
+
+  <!-- Datos estructurados JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Virginia Jose Ramirez Martinez",
+      "jobTitle": "Licenciada en Marketing & Estrategia",
+      "email": "mailto:vjrm1008@gmail.com"
+    }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN con configuración personalizada 60-30-10 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            petrol: '#03524E',      /* Fondo principal Dark Mode */
+            petrolDark: '#044D4A',  /* Fondo secundario profundo */
+            petrolCard: '#06625E',  /* Tarjetas elevadas */
+            ice: '#EBF7F6',         /* 60% Primary: Blanco hielo / menta ultra claro */
+            turquoise: '#1BB39C',   /* 30% Secondary: Turquesa vibrante */
+            coral: '#F36560',       /* 10% Accent: Coral cálido */
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-petrol text-ice font-sans antialiased selection:bg-coral selection:text-ice overflow-x-hidden">
+
+  <!-- =========================================================
+       1. NAVEGACIÓN FIJA CON GLASSMORPHISM
+       ========================================================= -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-petrol/90 backdrop-blur-md border-b border-turquoise/20 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Marca / Logo -->
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <span class="w-10 h-10 rounded-xl bg-petrolCard border border-turquoise/35 flex items-center justify-center text-turquoise group-hover:bg-turquoise group-hover:text-petrol transition-colors">
+          <i data-lucide="compass" class="w-5 h-5"></i>
+        </span>
+        <div class="leading-tight">
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-ice block">
+            Virginia Ramirez<span class="text-coral">.</span>
+          </span>
+          <span class="text-[11px] uppercase tracking-widest text-turquoise font-semibold">Marketing & Estrategia</span>
+        </div>
+      </a>
+
+      <!-- Enlaces Desktop -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-ice/85">
+        <a href="#inicio" class="hover:text-turquoise transition-colors py-2">Inicio</a>
+        <a href="#sobre-mi" class="hover:text-turquoise transition-colors py-2">Sobre Mí</a>
+        <a href="#portafolio" class="hover:text-turquoise transition-colors py-2">Portafolio</a>
+        <a href="#experiencia" class="hover:text-turquoise transition-colors py-2">Experiencia</a>
+        <a href="#habilidades" class="hover:text-turquoise transition-colors py-2">Habilidades</a>
+        <a href="#educacion" class="hover:text-turquoise transition-colors py-2">Educación</a>
+        <a href="#videos" class="hover:text-turquoise transition-colors py-2">Videos</a>
+        <a href="#contacto" class="hover:text-turquoise transition-colors py-2">Contacto</a>
+      </nav>
+
+      <!-- Botón CTA Principal (10% Coral) + Menú Móvil -->
+      <div class="flex items-center gap-3">
+        <a href="#contacto" class="inline-flex items-center gap-2 bg-coral hover:bg-coral/90 text-ice font-display font-bold text-sm px-5 py-2.5 rounded-xl shadow-lg shadow-coral/25 transition-transform active:scale-95">
+          <span>Contactar</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+
+        <button id="mobileMenuBtn" aria-label="Abrir menú de navegación" class="lg:hidden p-2.5 rounded-xl bg-petrolCard border border-turquoise/25 text-ice hover:text-turquoise">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil / Tablet -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-petrolDark border-b border-turquoise/25 px-6 py-5 space-y-2">
+      <a href="#inicio" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Inicio</a>
+      <a href="#sobre-mi" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Sobre Mí</a>
+      <a href="#portafolio" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Portafolio</a>
+      <a href="#experiencia" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Experiencia</a>
+      <a href="#habilidades" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Habilidades</a>
+      <a href="#educacion" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Educación</a>
+      <a href="#videos" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Videos</a>
+      <a href="#contacto" class="mobile-link block py-2 text-ice font-medium hover:text-turquoise">Contacto</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION
+       ========================================================= -->
+  <main id="inicio" class="pt-28 pb-20 lg:pt-36 lg:pb-28 relative overflow-hidden">
+    <!-- Resplandores ambientales sutiles -->
+    <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-turquoise/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute top-44 -right-24 w-80 h-80 rounded-full bg-coral/10 blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Columna Izquierda: Identidad & Propuesta de Valor (60% Primary) -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Badge superior -->
+          <div class="hero-reveal inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-petrolCard border border-turquoise/30 text-xs sm:text-sm font-semibold text-ice">
+            <span class="w-2.5 h-2.5 rounded-full bg-turquoise animate-pulse"></span>
+            <span>Juticalpa, Olancho, Honduras &bull; Disponible</span>
+          </div>
+
+          <!-- Título Principal y Subtítulo -->
+          <div class="space-y-3">
+            <h1 class="hero-reveal font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] leading-[1.08] tracking-tight text-ice">
+              Virginia Jose Ramirez Martinez
+            </h1>
+            <p class="hero-reveal font-display font-bold text-lg sm:text-xl lg:text-2xl text-turquoise leading-snug">
+              Licenciatura en Marketing | Gestión de Documentación &amp; Edición Gráfica Promocional
+            </p>
+          </div>
+
+          <!-- Resumen del Perfil Profesional -->
+          <p class="hero-reveal text-base sm:text-lg text-ice/85 max-w-2xl leading-relaxed">
+            Estudiante de Licenciatura en Marketing orientada al logro de metas, la captación de público y el servicio al cliente. Especialista en elaboración de informes, propuestas comerciales y estrategias promocionales de alto impacto y bajo costo.
+          </p>
+
+          <!-- Botones CTA (10% Coral & 30% Turquesa) -->
+          <div class="hero-reveal flex flex-wrap items-center gap-4 pt-2">
+            <a href="#portafolio" class="inline-flex items-center justify-center gap-2.5 bg-coral hover:bg-coral/90 text-ice font-display font-bold px-7 py-4 rounded-xl shadow-xl shadow-coral/25 transition-all hover:-translate-y-0.5">
+              <span>Explorar Portafolio</span>
+              <i data-lucide="folder-kanban" class="w-5 h-5"></i>
+            </a>
+
+            <a href="#experiencia" class="inline-flex items-center justify-center gap-2.5 bg-petrolCard/70 hover:bg-turquoise/15 text-ice border-2 border-turquoise font-display font-bold px-7 py-3.5 rounded-xl transition-all hover:-translate-y-0.5">
+              <i data-lucide="briefcase" class="w-5 h-5 text-turquoise"></i>
+              <span>Ver Experiencia</span>
+            </a>
+          </div>
+
+          <!-- Indicadores de Valor del CV -->
+          <div class="hero-reveal pt-4 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-ice/80 border-t border-turquoise/20">
+            <div class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-turquoise"></i>
+              <span>Estrategia &amp; Captación</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-turquoise"></i>
+              <span>Propuestas Comerciales</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-turquoise"></i>
+              <span>Análisis de Datos en Excel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Panel Interactivo de Enfoque & Perfil Estratégico -->
+        <div class="lg:col-span-5">
+          <div class="hero-card bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+            <!-- Encabezado de la tarjeta -->
+            <div class="flex items-center justify-between pb-5 border-b border-turquoise/20">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-2xl bg-petrolDark border border-turquoise/35 flex items-center justify-center text-turquoise">
+                  <i data-lucide="layers" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <p class="font-display font-bold text-ice text-base">Perfil Estratégico</p>
+                  <p class="text-xs text-ice/70">Enfoque profesional multidisciplinario</p>
+                </div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-coral text-ice font-display font-bold text-xs">
+                UTH &bull; MKT
+              </span>
+            </div>
+
+            <!-- Selector Interactivo de 3 Áreas Clave del CV -->
+            <div class="mt-5 grid grid-cols-3 gap-1.5 bg-petrolDark p-1.5 rounded-xl border border-turquoise/20">
+              <button type="button" data-focus-area="marketing" class="focus-tab py-2 px-2 rounded-lg text-[11px] sm:text-xs font-display font-bold bg-turquoise text-petrol transition-all text-center">
+                Marketing &amp; Captación
+              </button>
+              <button type="button" data-focus-area="consultoria" class="focus-tab py-2 px-2 rounded-lg text-[11px] sm:text-xs font-display font-bold text-ice/80 hover:text-ice transition-all text-center">
+                Consultoría &amp; Informes
+              </button>
+              <button type="button" data-focus-area="datos" class="focus-tab py-2 px-2 rounded-lg text-[11px] sm:text-xs font-display font-bold text-ice/80 hover:text-ice transition-all text-center">
+                Análisis &amp; Datos
+              </button>
+            </div>
+
+            <!-- Contenido dinámico animado con GSAP -->
+            <div id="focusPanelContent" class="mt-5 space-y-4">
+              <div class="grid grid-cols-2 gap-3.5">
+                <div class="bg-petrolDark/90 border border-turquoise/20 rounded-2xl p-4">
+                  <span id="focusMetric1Label" class="text-[11px] font-semibold uppercase tracking-wider text-turquoise block">
+                    Enfoque Estratégico
+                  </span>
+                  <p id="focusMetric1Value" class="font-display font-extrabold text-2xl sm:text-3xl text-ice mt-1">
+                    Alto Impacto
+                  </p>
+                  <p id="focusMetric1Sub" class="text-xs text-ice/70 mt-1">Campañas de bajo costo</p>
+                </div>
+
+                <div class="bg-petrolDark/90 border border-turquoise/20 rounded-2xl p-4">
+                  <span id="focusMetric2Label" class="text-[11px] font-semibold uppercase tracking-wider text-turquoise block">
+                    Proyecto Clave
+                  </span>
+                  <p id="focusMetric2Value" class="font-display font-extrabold text-2xl sm:text-3xl text-coral mt-1">
+                    360&deg; UTH
+                  </p>
+                  <p id="focusMetric2Sub" class="text-xs text-ice/70 mt-1">Fidelización estudiantil</p>
+                </div>
+              </div>
+
+              <!-- Lista de entregables clave según área seleccionada -->
+              <div class="bg-petrolDark/90 border border-turquoise/20 rounded-2xl p-4 space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-display font-bold uppercase tracking-wider text-turquoise">Entregables Clave</span>
+                  <i data-lucide="sparkles" class="w-4 h-4 text-coral"></i>
+                </div>
+                <ul id="focusDeliverables" class="space-y-2 text-xs sm:text-sm text-ice/90">
+                  <li class="flex items-start gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-turquoise mt-1.5 shrink-0"></span>
+                    <span>Propuesta integral "Escuchando al futuro profesional"</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-turquoise mt-1.5 shrink-0"></span>
+                    <span>Protocolos de atención y seguimiento de prospectos</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-coral mt-1.5 shrink-0"></span>
+                    <span>Edición gráfica promocional en Canva e InShot</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-turquoise/20 flex items-center justify-between text-xs text-ice/75">
+              <span>Selecciona un área para explorar el enfoque</span>
+              <span class="text-turquoise font-semibold">CV Verificado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       3. SOBRE MÍ & PROPUESTA DE VALOR
+       ========================================================= -->
+  <section id="sobre-mi" class="py-16 lg:py-24 bg-petrolDark border-y border-turquoise/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+
+        <!-- Columna Izquierda: Síntesis del Perfil Profesional -->
+        <div class="lg:col-span-7 bg-petrolCard border border-turquoise/25 rounded-3xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-turquoise/15 text-turquoise font-display font-bold text-xs uppercase tracking-wider mb-4">
+              <i data-lucide="user-check" class="w-4 h-4"></i>
+              Sobre Mí &amp; Propuesta de Valor
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-ice leading-snug">
+              Organización analítica de datos combinada con creatividad promocional de bajo costo.
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-ice/85 leading-relaxed">
+              Como estudiante de <strong class="text-ice">Licenciatura en Marketing</strong> en la Universidad Tecnológica de Honduras (UTH), me enfoco en el logro de metas medibles, la captación efectiva de público y la excelencia en el servicio al cliente.
+            </p>
+            <p class="mt-3 text-sm sm:text-base text-ice/85 leading-relaxed">
+              Cuento con experiencia comprobada en la <span class="text-turquoise font-medium">elaboración y estructuración de informes técnicos, propuestas comerciales y documentos profesionales</span> para el sector estudiantil y empresarial, integrando herramientas de análisis y edición gráfica.
+            </p>
+          </div>
+
+          <!-- 3 Pilares de Valor -->
+          <div class="mt-7 pt-6 border-t border-turquoise/20 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="p-3.5 rounded-2xl bg-petrolDark/80 border border-turquoise/20">
+              <p class="font-display font-bold text-sm text-turquoise">Captación &amp; Servicio</p>
+              <p class="text-xs text-ice/75 mt-1">Atención orientada a conversión y fidelización.</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-petrolDark/80 border border-turquoise/20">
+              <p class="font-display font-bold text-sm text-turquoise">Rigor Analítico</p>
+              <p class="text-xs text-ice/75 mt-1">Tabulación y estructura clara de información.</p>
+            </div>
+            <div class="p-3.5 rounded-2xl bg-petrolDark/80 border border-turquoise/20">
+              <p class="font-display font-bold text-sm text-coral">Alto Impacto</p>
+              <p class="text-xs text-ice/75 mt-1">Estrategias promocionales optimizadas en costo.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Datos Rápidos & Idiomas -->
+        <div class="lg:col-span-5 bg-petrolCard border border-turquoise/25 rounded-3xl p-7 sm:p-9 flex flex-col justify-between space-y-6">
+          <div>
+            <h3 class="font-display font-bold text-xl text-ice flex items-center gap-2.5 pb-4 border-b border-turquoise/20">
+              <i data-lucide="info" class="w-5 h-5 text-turquoise"></i>
+              Información Rápida
+            </h3>
+
+            <ul class="mt-5 space-y-4 text-sm">
+              <li class="flex items-start gap-3">
+                <span class="w-9 h-9 rounded-xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-turquoise shrink-0">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                </span>
+                <div>
+                  <span class="text-xs text-ice/65 block">Ubicación</span>
+                  <span class="font-semibold text-ice">Juticalpa, Olancho, Honduras</span>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <span class="w-9 h-9 rounded-xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-turquoise shrink-0">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                </span>
+                <div>
+                  <span class="text-xs text-ice/65 block">Correo Electrónico</span>
+                  <a href="mailto:vjrm1008@gmail.com" class="font-semibold text-ice hover:text-turquoise transition-colors">vjrm1008@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <span class="w-9 h-9 rounded-xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-turquoise shrink-0">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                </span>
+                <div>
+                  <span class="text-xs text-ice/65 block">Teléfono Directo</span>
+                  <a href="tel:+50498240279" class="font-semibold text-ice hover:text-turquoise transition-colors">+504 9824-0279</a>
+                </div>
+              </li>
+
+              <li class="flex items-start gap-3">
+                <span class="w-9 h-9 rounded-xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-coral shrink-0">
+                  <i data-lucide="clock" class="w-4 h-4"></i>
+                </span>
+                <div>
+                  <span class="text-xs text-ice/65 block">Disponibilidad</span>
+                  <span class="font-semibold text-ice">Disponibilidad de horario inmediata</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bloque de Idiomas -->
+          <div class="p-5 rounded-2xl bg-petrolDark border border-turquoise/25 space-y-3">
+            <div class="flex items-center gap-2 text-turquoise font-display font-bold text-xs uppercase tracking-wider">
+              <i data-lucide="languages" class="w-4 h-4"></i>
+              <span>Idiomas</span>
+            </div>
+            <div class="space-y-2.5 text-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-semibold text-ice">Español</span>
+                <span class="px-2.5 py-0.5 rounded-md bg-turquoise/20 text-turquoise font-display font-bold text-xs">Nativo</span>
+              </div>
+              <div class="pt-2 border-t border-turquoise/15">
+                <div class="flex items-center justify-between">
+                  <span class="font-semibold text-ice">Inglés</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-coral/20 text-coral font-display font-bold text-xs">Nivel Intermedio</span>
+                </div>
+                <p class="text-xs text-ice/75 mt-1">Comprensión de lectura técnica y comunicación comercial.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. PORTAFOLIO DE PROPUESTAS DE MARKETING ESTRATÉGICO
+       ========================================================= -->
+  <section id="portafolio" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Encabezado y Filtros -->
+      <div class="reveal-section flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="inline-flex items-center gap-2 text-turquoise font-display font-bold text-xs uppercase tracking-widest mb-2">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Propuestas &amp; Proyectos Destacados
+          </span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ice">
+            Portafolio de Marketing Estratégico
+          </h2>
+        </div>
+
+        <!-- Filtros Interactivos -->
+        <div id="filterBar" class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar proyectos del portafolio">
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-display font-bold bg-turquoise text-petrol transition-all">
+            Todos
+          </button>
+          <button type="button" data-filter="Marketing Académico" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-display font-bold bg-petrolCard text-ice border border-turquoise/25 hover:border-turquoise transition-all">
+            Marketing Académico
+          </button>
+          <button type="button" data-filter="Modelos de Negocio" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-display font-bold bg-petrolCard text-ice border border-turquoise/25 hover:border-turquoise transition-all">
+            Modelos de Negocio
+          </button>
+          <button type="button" data-filter="Consultoría & Documentación" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-display font-bold bg-petrolCard text-ice border border-turquoise/25 hover:border-turquoise transition-all">
+            Consultoría &amp; Documentación
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 4 Tarjetas del Portafolio -->
+      <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 gap-7">
+
+        <!-- Proyecto 1 -->
+        <article data-category="Marketing Académico" class="portfolio-card bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+          <div>
+            <div class="p-6 sm:p-7 bg-petrolDark border-b border-turquoise/20 relative overflow-hidden">
+              <div class="flex items-center justify-between gap-3 relative z-10 mb-3">
+                <span class="px-3 py-1 rounded-full bg-turquoise/20 border border-turquoise/40 text-turquoise text-xs font-display font-bold">
+                  Marketing Académico
+                </span>
+                <span class="px-3 py-1 rounded-full bg-coral text-ice text-xs font-display font-extrabold">
+                  Propuesta Integral
+                </span>
+              </div>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl text-ice relative z-10">
+                Estrategia de Fidelización y Captación Académica: &ldquo;Escuchando al futuro profesional&rdquo;
+              </h3>
+            </div>
+
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+                Propuesta integral de marketing diseñada para el ámbito universitario, integrando protocolos estructurados de atención al estudiante, orientación académica personalizada y seguimiento de prospectos.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Atención al Estudiante</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Captación de Prospectos</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Fidelización</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 sm:px-7 pb-6 sm:pb-7">
+            <button type="button" data-project-id="0" class="open-modal-btn w-full py-3.5 px-5 rounded-xl bg-petrolDark hover:bg-turquoise text-ice hover:text-petrol border border-turquoise/35 font-display font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+              <span>Ver Detalle</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article data-category="Modelos de Negocio" class="portfolio-card bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+          <div>
+            <div class="p-6 sm:p-7 bg-petrolDark border-b border-turquoise/20 relative overflow-hidden">
+              <div class="flex items-center justify-between gap-3 relative z-10 mb-3">
+                <span class="px-3 py-1 rounded-full bg-turquoise/20 border border-turquoise/40 text-turquoise text-xs font-display font-bold">
+                  Modelos de Negocio
+                </span>
+                <span class="px-3 py-1 rounded-full bg-coral text-ice text-xs font-display font-extrabold">
+                  Factibilidad Local
+                </span>
+              </div>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl text-ice relative z-10">
+                Modelos de Negocio Local &amp; Factibilidad Comercial
+              </h3>
+            </div>
+
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+                Formulación de proyectos comerciales e investigación de factibilidad para iniciativas gastronómicas móviles, centros de atención infantil y espacios para eventos en el mercado local.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Investigación de Mercado</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Gastronomía Móvil</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Plan Comercial</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 sm:px-7 pb-6 sm:pb-7">
+            <button type="button" data-project-id="1" class="open-modal-btn w-full py-3.5 px-5 rounded-xl bg-petrolDark hover:bg-turquoise text-ice hover:text-petrol border border-turquoise/35 font-display font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+              <span>Ver Detalle</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article data-category="Consultoría & Documentación" class="portfolio-card bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+          <div>
+            <div class="p-6 sm:p-7 bg-petrolDark border-b border-turquoise/20 relative overflow-hidden">
+              <div class="flex items-center justify-between gap-3 relative z-10 mb-3">
+                <span class="px-3 py-1 rounded-full bg-turquoise/20 border border-turquoise/40 text-turquoise text-xs font-display font-bold">
+                  Consultoría &amp; Documentación
+                </span>
+                <span class="px-3 py-1 rounded-full bg-coral text-ice text-xs font-display font-extrabold">
+                  Perfiles Técnicos
+                </span>
+              </div>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl text-ice relative z-10">
+                Optimización y Diseño de Hojas de Vida Especializadas
+              </h3>
+            </div>
+
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+                Redacción y estructuración profesional de currículums en Microsoft Word adaptados a perfiles técnicos y especializados en áreas como Tecnologías de la Información (IT), Psicología y más.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Microsoft Word</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Marca Personal</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">IT &amp; Psicología</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 sm:px-7 pb-6 sm:pb-7">
+            <button type="button" data-project-id="2" class="open-modal-btn w-full py-3.5 px-5 rounded-xl bg-petrolDark hover:bg-turquoise text-ice hover:text-petrol border border-turquoise/35 font-display font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+              <span>Ver Detalle</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Proyecto 4 -->
+        <article data-category="Consultoría & Documentación" class="portfolio-card bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 shadow-xl">
+          <div>
+            <div class="p-6 sm:p-7 bg-petrolDark border-b border-turquoise/20 relative overflow-hidden">
+              <div class="flex items-center justify-between gap-3 relative z-10 mb-3">
+                <span class="px-3 py-1 rounded-full bg-turquoise/20 border border-turquoise/40 text-turquoise text-xs font-display font-bold">
+                  Consultoría &amp; Documentación
+                </span>
+                <span class="px-3 py-1 rounded-full bg-coral text-ice text-xs font-display font-extrabold">
+                  Excel &amp; Estadística
+                </span>
+              </div>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl text-ice relative z-10">
+                Sistematización de Datos Comercial e Institucional
+              </h3>
+            </div>
+
+            <div class="p-6 sm:p-7 space-y-4">
+              <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+                Organización, tabulación y procesamiento claro de información utilizando Microsoft Excel y estadística aplicada para la generación de reportes ejecutivos y toma de decisiones.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Microsoft Excel</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Estadística Aplicada</span>
+                <span class="text-xs px-3 py-1 rounded-lg bg-petrolDark text-ice/85 border border-turquoise/20">Reportes</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 sm:px-7 pb-6 sm:pb-7">
+            <button type="button" data-project-id="3" class="open-modal-btn w-full py-3.5 px-5 rounded-xl bg-petrolDark hover:bg-turquoise text-ice hover:text-petrol border border-turquoise/35 font-display font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+              <span>Ver Detalle</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. EXPERIENCIA PRÁCTICA & SERVICIOS INDEPENDIENTES
+       ========================================================= -->
+  <section id="experiencia" class="py-20 lg:py-28 bg-petrolDark border-y border-turquoise/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-3xl mb-12">
+        <span class="inline-flex items-center gap-2 text-turquoise font-display font-bold text-xs uppercase tracking-widest mb-2">
+          <i data-lucide="briefcase" class="w-4 h-4"></i>
+          Trayectoria &amp; Servicios Profesionales
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ice">
+          Experiencia Práctica &amp; Servicios Independientes
+        </h2>
+        <p class="mt-3 text-ice/80 text-sm sm:text-base">
+          Servicios Independientes de Redacción y Consultoría enfocados en calidad documental, claridad analítica y presentación ejecutiva.
+        </p>
+      </div>
+
+      <!-- Timeline / Tarjetas Estructuradas -->
+      <div class="reveal-section relative pl-6 sm:pl-8 border-l-2 border-turquoise/40 space-y-6">
+
+        <!-- Item 1 -->
+        <div class="relative bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-2xl p-6 sm:p-7 transition-colors">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-coral border-4 border-petrolDark"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice">
+              Optimización y Diseño de Hojas de Vida
+            </h3>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-turquoise/15 text-turquoise text-xs font-display font-bold w-fit">
+              Microsoft Word &bull; Marca Personal
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+            Redacción y estructuración profesional de currículums en Microsoft Word adaptados a perfiles técnicos y especializados (IT, Psicología, entre otros), destacando competencias clave y logros medibles.
+          </p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="relative bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-2xl p-6 sm:p-7 transition-colors">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-turquoise border-4 border-petrolDark"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice">
+              Elaboración de Informes Técnicos y Multidisciplinarios
+            </h3>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-turquoise/15 text-turquoise text-xs font-display font-bold w-fit">
+              Nivel Básico, Intermedio y Avanzado
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+            Redacción, edición y estructuración rigurosa de informes a nivel básico, intermedio y avanzado para diversos sectores temáticos, garantizando coherencia metodológica y presentación impecable.
+          </p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="relative bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-2xl p-6 sm:p-7 transition-colors">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-turquoise border-4 border-petrolDark"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice">
+              Formulación de Propuestas de Consultoría
+            </h3>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-turquoise/15 text-turquoise text-xs font-display font-bold w-fit">
+              Documentación Comercial
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+            Diseño y estructuración de proyectos, propuestas comerciales y documentación estratégica para servicios de consultoría orientados a la captación de clientes y desarrollo institucional.
+          </p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="relative bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-2xl p-6 sm:p-7 transition-colors">
+          <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-coral border-4 border-petrolDark"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice">
+              Sistematización de Datos Comercial e Institucional
+            </h3>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-coral/20 text-coral text-xs font-display font-bold w-fit">
+              Microsoft Excel
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-ice/85 leading-relaxed">
+            Organización, tabulación y procesamiento claro de información utilizando Microsoft Excel, transformando registros complejos en reportes comprensibles y accionables.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. COMPETENCIAS TÉCNICAS, HERRAMIENTAS Y HABILIDADES
+       ========================================================= -->
+  <section id="habilidades" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-2xl mb-12">
+        <span class="inline-flex items-center gap-2 text-turquoise font-display font-bold text-xs uppercase tracking-widest mb-2">
+          <i data-lucide="cpu" class="w-4 h-4"></i>
+          Competencias &amp; Stack Digital
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ice">
+          Competencias Técnicas y Habilidades
+        </h2>
+        <p class="mt-3 text-ice/80 text-sm sm:text-base">
+          Integración de estrategia promocional, análisis estadístico y dominio de herramientas digitales y de inteligencia artificial.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+        <!-- Columna Izquierda: Barras de Dominio Animadas con GSAP ScrollTrigger -->
+        <div class="lg:col-span-6 bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex items-center gap-3 pb-4 border-b border-turquoise/20">
+            <div class="w-10 h-10 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center">
+              <i data-lucide="bar-chart-2" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-ice">Áreas de Especialización</h3>
+          </div>
+
+          <div class="space-y-5">
+            <!-- Área 1: Marketing y Estrategia -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1.5">
+                <span class="text-ice">Marketing y Estrategia</span>
+                <span class="text-coral font-display font-bold">95%</span>
+              </div>
+              <p class="text-xs text-ice/75 mb-2">Marketing Digital, Estrategias de Promoción y Edición de publicidad.</p>
+              <div class="w-full h-3 bg-petrolDark rounded-full overflow-hidden p-0.5 border border-turquoise/20">
+                <div class="skill-bar h-full rounded-full bg-gradient-to-r from-turquoise to-coral" data-width="95%" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <!-- Área 2: Herramientas Digitales -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1.5">
+                <span class="text-ice">Herramientas Digitales &amp; IA</span>
+                <span class="text-turquoise font-display font-bold">92%</span>
+              </div>
+              <p class="text-xs text-ice/75 mb-2">Canva, Microsoft Office (Excel, Word, PowerPoint), InShot, Google Gemini.</p>
+              <div class="w-full h-3 bg-petrolDark rounded-full overflow-hidden p-0.5 border border-turquoise/20">
+                <div class="skill-bar h-full rounded-full bg-turquoise" data-width="92%" style="width: 92%"></div>
+              </div>
+            </div>
+
+            <!-- Área 3: Habilidades Analíticas -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1.5">
+                <span class="text-ice">Habilidades Analíticas</span>
+                <span class="text-turquoise font-display font-bold">90%</span>
+              </div>
+              <p class="text-xs text-ice/75 mb-2">Estadística aplicada a datos, análisis de datos, visualización de datos y reportes.</p>
+              <div class="w-full h-3 bg-petrolDark rounded-full overflow-hidden p-0.5 border border-turquoise/20">
+                <div class="skill-bar h-full rounded-full bg-turquoise" data-width="90%" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <!-- Área 4: Habilidades Blandas -->
+            <div>
+              <div class="flex justify-between text-sm font-semibold mb-1.5">
+                <span class="text-ice">Habilidades Blandas &amp; Comunicación</span>
+                <span class="text-coral font-display font-bold">94%</span>
+              </div>
+              <p class="text-xs text-ice/75 mb-2">Comunicación escrita y oratoria, gestión del tiempo, redacción creativa y resolución de problemas.</p>
+              <div class="w-full h-3 bg-petrolDark rounded-full overflow-hidden p-0.5 border border-turquoise/20">
+                <div class="skill-bar h-full rounded-full bg-gradient-to-r from-turquoise to-coral" data-width="94%" style="width: 94%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Tarjetas Detalladas por Categoría -->
+        <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+
+          <!-- Card 1 -->
+          <div class="bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl p-6 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center mb-4">
+                <i data-lucide="megaphone" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-display font-bold text-lg text-ice mb-3">Marketing y Estrategia</h4>
+              <ul class="space-y-2 text-sm text-ice/85">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Marketing Digital</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Estrategias de Promoción</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Edición de publicidad</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl p-6 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-coral/15 text-coral flex items-center justify-center mb-4">
+                <i data-lucide="laptop" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-display font-bold text-lg text-ice mb-3">Herramientas Digitales</h4>
+              <ul class="space-y-2 text-sm text-ice/85">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-coral"></span>Canva &amp; InShot</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Excel, Word &amp; PowerPoint</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Google Gemini</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl p-6 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center mb-4">
+                <i data-lucide="pie-chart" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-display font-bold text-lg text-ice mb-3">Habilidades Analíticas</h4>
+              <ul class="space-y-2 text-sm text-ice/85">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Estadística aplicada a datos</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Análisis y visualización</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Elaboración de reportes</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-petrolCard border border-turquoise/25 hover:border-turquoise rounded-3xl p-6 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center mb-4">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-display font-bold text-lg text-ice mb-3">Habilidades Blandas</h4>
+              <ul class="space-y-2 text-sm text-ice/85">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Comunicación escrita y oratoria</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-turquoise"></span>Gestión del tiempo</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-coral"></span>Redacción creativa y resolución</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. EDUCACIÓN Y CERTIFICACIONES
+       ========================================================= -->
+  <section id="educacion" class="py-20 lg:py-28 bg-petrolDark border-y border-turquoise/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section max-w-2xl mb-12">
+        <span class="inline-flex items-center gap-2 text-turquoise font-display font-bold text-xs uppercase tracking-widest mb-2">
+          <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+          Formación Académica &amp; Acreditaciones
+        </span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ice">
+          Educación y Certificaciones
+        </h2>
+      </div>
+
+      <div class="reveal-section grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- Columna 1: Educación Formal -->
+        <div class="space-y-5">
+          <h3 class="font-display font-bold text-lg text-turquoise uppercase tracking-wider flex items-center gap-2">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            Educación
+          </h3>
+
+          <!-- Educación 1 -->
+          <div class="bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-coral text-ice font-display font-bold text-xs mb-3">
+                  En curso
+                </span>
+                <h4 class="font-display font-extrabold text-xl text-ice">
+                  Licenciatura en Marketing
+                </h4>
+                <p class="text-sm text-turquoise font-semibold mt-1">
+                  Universidad Tecnológica de Honduras (UTH)
+                </p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-turquoise shrink-0">
+                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Educación 2 -->
+          <div class="bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-turquoise/20 text-turquoise font-display font-bold text-xs mb-3">
+                  Completado
+                </span>
+                <h4 class="font-display font-extrabold text-xl text-ice">
+                  Bachillerato en Ciencias y Humanidades
+                </h4>
+                <p class="text-sm text-ice/80 font-medium mt-1">
+                  Instituto Hondureño de Educación por Radio (IHER)
+                </p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-turquoise shrink-0">
+                <i data-lucide="school" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna 2: Certificaciones y Formación Complementaria -->
+        <div class="space-y-5">
+          <h3 class="font-display font-bold text-lg text-turquoise uppercase tracking-wider flex items-center gap-2">
+            <i data-lucide="award" class="w-5 h-5"></i>
+            Certificaciones y Formación Complementaria
+          </h3>
+
+          <!-- Certificación 1 -->
+          <div class="bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-turquoise/20 text-turquoise font-display font-bold text-xs mb-3">
+                  Diploma Universitario
+                </span>
+                <h4 class="font-display font-extrabold text-xl text-ice">
+                  Diploma en Micro-emprendimiento
+                </h4>
+                <p class="text-sm text-ice/80 font-medium mt-1">
+                  Universidad Tecnológica de Honduras (UTH)
+                </p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-coral shrink-0">
+                <i data-lucide="rocket" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificación 2 -->
+          <div class="bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-7">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-turquoise/20 text-turquoise font-display font-bold text-xs mb-3">
+                  Acreditación Técnica
+                </span>
+                <h4 class="font-display font-extrabold text-xl text-ice">
+                  Certificación CISCO (Hardware y Ciberseguridad)
+                </h4>
+                <p class="text-sm text-ice/80 font-medium mt-1">
+                  CISCO Networking Academy
+                </p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-petrolDark border border-turquoise/25 flex items-center justify-center text-turquoise shrink-0">
+                <i data-lucide="shield-check" class="w-6 h-6"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECCIÓN: VIDEOS Y CONTENIDO (GESTIONADO DESDE JSON)
+       ========================================================= -->
+  <section id="videos" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-section">
+        <div>
+          <span class="text-xs font-display font-bold uppercase tracking-widest text-turquoise">Contenido Audiovisual</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ice mt-2">
+            Videos &amp; Redes Sociales
+          </h2>
+          <p class="text-ice/75 mt-3 max-w-2xl text-sm sm:text-base">
+            Cápsulas, reels y presentaciones sobre estrategia, marketing digital y comunicación.
+          </p>
+        </div>
+      </div>
+
+      <div id="videosGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Cargado dinámicamente desde data/videos.json -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. CONTACTO DIRECTO & FOOTER
+       ========================================================= -->
+  <section id="contacto" class="py-20 lg:py-28 bg-petrolDark border-y border-turquoise/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal-section bg-petrolCard border border-turquoise/25 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Columna Izquierda: Tarjetas de Contacto Directo -->
+          <div class="lg:col-span-5 space-y-6">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-coral/20 text-coral font-display font-bold text-xs uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-coral"></span>
+              Contacto Directo
+            </span>
+
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ice leading-tight">
+              Impulsemos tu proyecto o equipo comercial
+            </h2>
+
+            <p class="text-ice/85 text-sm sm:text-base leading-relaxed">
+              Disponible para oportunidades laborales en marketing, pasantías profesionales, consultoría documental y desarrollo de estrategias promocionales.
+            </p>
+
+            <!-- Tarjetas Interactivas de Contacto -->
+            <div class="space-y-3.5">
+              <!-- Correo con botón rápido de copiar -->
+              <div class="p-4 rounded-2xl bg-petrolDark border border-turquoise/25 hover:border-turquoise transition-colors flex items-center justify-between gap-3">
+                <a href="mailto:vjrm1008@gmail.com" class="flex items-center gap-3 overflow-hidden group">
+                  <span class="w-10 h-10 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center shrink-0">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                  </span>
+                  <div class="overflow-hidden">
+                    <span class="text-[11px] uppercase tracking-wider text-ice/65 block">Correo Electrónico</span>
+                    <span id="emailText" class="text-sm font-semibold text-ice group-hover:text-turquoise transition-colors truncate block">vjrm1008@gmail.com</span>
+                  </div>
+                </a>
+                <button id="copyEmailBtn" type="button" class="px-3.5 py-2 rounded-xl bg-turquoise/15 hover:bg-turquoise text-turquoise hover:text-petrol text-xs font-display font-bold transition-colors shrink-0">
+                  Copiar
+                </button>
+              </div>
+
+              <!-- Teléfono / WhatsApp -->
+              <div class="p-4 rounded-2xl bg-petrolDark border border-turquoise/25 hover:border-turquoise transition-colors flex items-center justify-between gap-3">
+                <a href="https://wa.me/50498240279" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 group">
+                  <span class="w-10 h-10 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center shrink-0">
+                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                  </span>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-ice/65 block">Teléfono / WhatsApp</span>
+                    <span class="text-sm font-semibold text-ice group-hover:text-turquoise transition-colors">+504 9824-0279</span>
+                  </div>
+                </a>
+                <a href="https://wa.me/50498240279" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-coral/15 hover:bg-coral text-coral hover:text-ice text-xs font-display font-bold transition-colors shrink-0">
+                  WhatsApp
+                </a>
+              </div>
+
+              <!-- Ubicación -->
+              <div class="p-4 rounded-2xl bg-petrolDark border border-turquoise/25 flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-turquoise/15 text-turquoise flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </span>
+                <div>
+                  <span class="text-[11px] uppercase tracking-wider text-ice/65 block">Ubicación</span>
+                  <span class="text-sm font-semibold text-ice">Juticalpa, Olancho, Honduras</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Formulario de Contacto Interactivo -->
+          <div class="lg:col-span-7 bg-petrolDark border border-turquoise/25 rounded-2xl p-6 sm:p-8">
+            <form id="contactForm" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="nameInput" class="block text-xs font-display font-bold uppercase tracking-wider text-ice/90 mb-2">
+                    Nombre Completo *
+                  </label>
+                  <input id="nameInput" type="text" required placeholder="Ej. Carlos Mendoza" class="w-full px-4 py-3 rounded-xl bg-petrolCard border border-turquoise/25 focus:border-turquoise focus:outline-none text-ice placeholder-ice/45 text-sm" />
+                </div>
+
+                <div>
+                  <label for="emailInput" class="block text-xs font-display font-bold uppercase tracking-wider text-ice/90 mb-2">
+                    Correo Electrónico *
+                  </label>
+                  <input id="emailInput" type="email" required placeholder="carlos@empresa.hn" class="w-full px-4 py-3 rounded-xl bg-petrolCard border border-turquoise/25 focus:border-turquoise focus:outline-none text-ice placeholder-ice/45 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="serviceInput" class="block text-xs font-display font-bold uppercase tracking-wider text-ice/90 mb-2">
+                  Motivo de Contacto
+                </label>
+                <select id="serviceInput" class="w-full px-4 py-3 rounded-xl bg-petrolCard border border-turquoise/25 focus:border-turquoise focus:outline-none text-ice text-sm">
+                  <option value="Oportunidad Laboral / Pasantía">Oportunidad Laboral / Pasantía en Marketing</option>
+                  <option value="Estrategia Promocional & Edición Gráfica">Estrategia Promocional &amp; Edición Gráfica</option>
+                  <option value="Informes Técnicos & Propuestas Comerciales">Informes Técnicos &amp; Propuestas Comerciales</option>
+                  <option value="Sistematización de Datos en Excel">Sistematización de Datos en Excel</option>
+                  <option value="Diseño y Optimización de CV">Diseño y Optimización de Hoja de Vida</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="messageInput" class="block text-xs font-display font-bold uppercase tracking-wider text-ice/90 mb-2">
+                  Mensaje *
+                </label>
+                <textarea id="messageInput" rows="4" required placeholder="Describe brevemente tu proyecto, vacante o requerimiento documental..." class="w-full px-4 py-3 rounded-xl bg-petrolCard border border-turquoise/25 focus:border-turquoise focus:outline-none text-ice placeholder-ice/45 text-sm resize-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-4 px-6 rounded-xl bg-coral hover:bg-coral/90 text-ice font-display font-bold text-base shadow-lg shadow-coral/25 flex items-center justify-center gap-2.5 transition-transform active:scale-[0.99]">
+                <span>Enviar Mensaje a Virginia</span>
+                <i data-lucide="send" class="w-5 h-5"></i>
+              </button>
+            </form>
+
+            <!-- Confirmación animada al enviar -->
+            <div id="formSuccessBox" class="hidden text-center py-8 space-y-4">
+              <div class="w-16 h-16 rounded-2xl bg-turquoise/20 text-turquoise border border-turquoise/40 flex items-center justify-center mx-auto">
+                <i data-lucide="check-circle" class="w-9 h-9"></i>
+              </div>
+              <h3 class="font-display font-extrabold text-2xl text-ice">¡Mensaje enviado correctamente!</h3>
+              <p id="formSuccessDetail" class="text-sm text-ice/85 max-w-md mx-auto">
+                Gracias por comunicarte. Virginia revisará tu mensaje y te responderá a la brevedad.
+              </p>
+              <button id="resetFormBtn" type="button" class="mt-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-petrolCard border border-turquoise/35 text-turquoise hover:bg-turquoise hover:text-petrol font-display font-bold text-xs transition-colors">
+                Enviar otra consulta
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="border-t border-turquoise/20 py-8 bg-petrolDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ice/75">
+      <p>&copy; 2026 <span class="text-ice font-semibold">Virginia Jose Ramirez Martinez</span> &bull; Licenciatura en Marketing &bull; Juticalpa, Olancho, Honduras.</p>
+      <div class="flex items-center gap-4">
+        <a href="mailto:vjrm1008@gmail.com" class="hover:text-turquoise transition-colors">vjrm1008@gmail.com</a>
+        <span>&bull;</span>
+        <a href="tel:+50498240279" class="hover:text-turquoise transition-colors">+504 9824-0279</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL DE DETALLE DEL PORTAFOLIO (#044D4A con borde #1BB39C)
+       ========================================================= -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalCard" class="bg-petrolDark border-2 border-turquoise rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-turquoise/25">
+        <div>
+          <span id="modalCategory" class="inline-block px-3 py-1 rounded-full bg-turquoise/20 text-turquoise font-display font-bold text-xs mb-2">
+            Categoría
+          </span>
+          <h3 id="modalTitle" class="font-display font-extrabold text-xl sm:text-2xl text-ice">
+            Título del Proyecto
+          </h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Cerrar ventana de detalle" class="p-2.5 rounded-xl bg-petrolCard text-ice hover:text-coral border border-turquoise/30 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="mt-6 space-y-5">
+        <!-- Contexto -->
+        <div class="p-4 rounded-2xl bg-petrolCard/80 border border-turquoise/20">
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-turquoise flex items-center gap-2 mb-1.5">
+            <i data-lucide="compass" class="w-4 h-4"></i>
+            Contexto
+          </h4>
+          <p id="modalContext" class="text-sm text-ice/90 leading-relaxed"></p>
+        </div>
+
+        <!-- Acciones Clave -->
+        <div class="p-4 rounded-2xl bg-petrolCard/80 border border-turquoise/20">
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-turquoise flex items-center gap-2 mb-1.5">
+            <i data-lucide="list-checks" class="w-4 h-4"></i>
+            Acciones Clave
+          </h4>
+          <p id="modalActions" class="text-sm text-ice/90 leading-relaxed"></p>
+        </div>
+
+        <!-- Entregables / Impacto -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-coral flex items-center gap-2 mb-3">
+            <i data-lucide="award" class="w-4 h-4"></i>
+            Entregables &amp; Impacto
+          </h4>
+          <div id="modalImpactGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+        </div>
+      </div>
+
+      <div class="mt-7 pt-4 border-t border-turquoise/25 flex flex-wrap items-center justify-between gap-3">
+        <button id="closeModalFooterBtn" type="button" class="px-5 py-2.5 rounded-xl bg-petrolCard hover:bg-petrol text-ice border border-turquoise/30 font-display font-bold text-xs transition-colors">
+          Cerrar
+        </button>
+        <button id="modalContactBtn" type="button" class="px-6 py-3 rounded-xl bg-coral hover:bg-coral/90 text-ice font-display font-bold text-sm transition-colors">
+          Consultar sobre este proyecto
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST / NOTIFICACIÓN FLOTANTE
+       ========================================================= -->
+  <div id="toastNotification" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-petrolDark border border-turquoise text-ice shadow-2xl">
+    <i data-lucide="check-circle-2" class="w-5 h-5 text-coral shrink-0"></i>
+    <span id="toastText" class="text-sm font-medium">Notificación</span>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: INTERACTIVIDAD & ANIMACIONES GSAP
+       ========================================================= -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "video-1",
+    "title": "Estrategia de Contenido para Redes Sociales",
+    "platform": "Instagram",
+    "category": "Marketing Digital",
+    "description": "Reel explicando cómo estructurar un calendario editorial efectivo para marcas en crecimiento.",
+    "url": "https://www.instagram.com/",
+    "duration": "0:45",
+    "date": "2026"
+  },
+  {
+    "id": "video-2",
+    "title": "Análisis de Campaña y Métricas Clave",
+    "platform": "TikTok",
+    "category": "Analítica",
+    "description": "Desglose rápido de KPIs esenciales para evaluar el retorno de inversión en pauta digital.",
+    "url": "https://www.tiktok.com/",
+    "duration": "1:10",
+    "date": "2026"
+  },
+  {
+    "id": "video-3",
+    "title": "Branding y Posicionamiento de Marca",
+    "platform": "YouTube",
+    "category": "Estrategia",
+    "description": "Presentación de caso práctico sobre identidad visual, propuesta de valor y conexión con la audiencia.",
+    "url": "https://www.youtube.com/",
+    "duration": "3:20",
+    "date": "2026"
+  }
+]
